@@ -12,7 +12,7 @@ export default function CategorySwiper({data}:{data:CategoryType[]}) {
   
   return (
     <>
-     <div className='w-[80%] mx-auto my-10 '>
+     <div className='hidden md:block w-[80%] mx-auto my-10 '>
   <h3 className='mb-3'>Shop Popular Categories </h3>
 
     <SwiperSlide className=' border'> 

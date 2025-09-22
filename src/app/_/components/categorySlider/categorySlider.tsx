@@ -1,10 +1,10 @@
-import AllCategories from '@/api/AllCategories';
 import React from 'react'
 import CategorySwiper from '../categorySwiper/categorySwiper';
+import GetAllCategories from '@/api/getAllCategories';
 
 export default async  function CategorySlider() {
 
-    const data=await AllCategories();
+    const data=await GetAllCategories();
 
     
 
